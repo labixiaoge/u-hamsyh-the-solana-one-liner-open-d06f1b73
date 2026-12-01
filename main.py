@@ -3,6 +3,8 @@
 
 Writes one original line of copy pitching Solana to /output/entry.txt.
 
+The line pitches Solana's speed and near-zero fees in plain language,
+with no jargon, so a reader with no crypto background can follow it.
 The line is a fixed string written by the author: no randomness, no network,
 no input data, so every run produces byte-identical output.
 """
